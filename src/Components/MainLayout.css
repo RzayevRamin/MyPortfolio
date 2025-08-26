@@ -1,0 +1,7 @@
+.mainLayoutContainer {
+    width: 90vw;
+    height: 96vh;
+    background-image: url('/src/assets/Background.png');
+    background-size: cover;
+    padding: 2vh 5vw;
+}
